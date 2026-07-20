@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PushUp Monkey — Delete your account &amp; data</title>
+<style>
+  :root { --amber:#F5A623; --navy:#1E2A3A; --muted:#5b6875; --cream:#FBF6EC; --line:#e7e0d2; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         color:var(--navy); background:var(--cream); line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:40px 22px 80px; }
+  header { text-align:center; margin-bottom:28px; }
+  header .logo { font-size:40px; }
+  h1 { font-size:26px; margin:10px 0 4px; }
+  h2 { font-size:20px; margin:32px 0 8px; border-bottom:2px solid var(--line); padding-bottom:6px; }
+  p, li { color:#2b3644; font-size:15.5px; }
+  a { color:#c07d10; }
+  .lang-toggle { text-align:center; margin-bottom:8px; }
+  .lang-toggle button { border:2px solid var(--line); background:#fff; color:var(--navy);
+        border-radius:20px; padding:6px 16px; font-size:14px; font-weight:600; cursor:pointer; margin:0 4px; }
+  .lang-toggle button.active { background:var(--amber); border-color:var(--amber); color:#fff; }
+  section[data-lang="es"] { display:none; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-top:16px; }
+  ol li { margin-bottom:8px; }
+  .mail { font-weight:700; }
+  table { border-collapse:collapse; width:100%; margin-top:10px; font-size:14.5px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; background:#fff; }
+  th { background:#fdf3e0; }
+  footer { text-align:center; color:var(--muted); font-size:13px; margin-top:48px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">🐵</div>
+    <h1>PushUp Monkey — Delete your account &amp; data</h1>
+    <div style="color:var(--muted);font-size:14px">Freedom Devs · Last updated: July 19, 2026</div>
+  </header>
+
+  <div class="lang-toggle">
+    <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+    <button id="btn-es" onclick="setLang('es')">Español</button>
+  </div>
+
+  <!-- ============ ENGLISH ============ -->
+  <section data-lang="en">
+    <p>This page explains how to request deletion of your <strong>PushUp Monkey</strong> account
+    (developed by <strong>Freedom Devs</strong>) and the data associated with it.</p>
+
+    <h2>How to request account &amp; data deletion</h2>
+    <div class="card">
+      <ol>
+        <li>Send an email to <a class="mail" href="mailto:chatgptllbu@gmail.com?subject=Delete%20my%20PushUp%20Monkey%20account">chatgptllbu@gmail.com</a>.</li>
+        <li>Use the subject line <strong>“Delete my PushUp Monkey account”</strong>.</li>
+        <li>Send it <strong>from the email address you used to sign in</strong> (or tell us that address) so we can verify the account.</li>
+      </ol>
+      <p style="margin:0">We will delete your account and associated cloud data within <strong>30 days</strong> and email you to confirm.</p>
+    </div>
+
+    <h2>What is deleted and what is kept</h2>
+    <table>
+      <tr><th>Data</th><th>Action</th></tr>
+      <tr><td>Account info (email, display name)</td><td>Permanently deleted</td></tr>
+      <tr><td>Cloud-synced workout history, streaks, goals</td><td>Permanently deleted</td></tr>
+      <tr><td>Leaderboard / ranking entries</td><td>Permanently deleted</td></tr>
+      <tr><td>Subscription records</td><td>Deleted, except minimal transaction records we must keep for legal/tax and fraud-prevention purposes</td></tr>
+    </table>
+    <p style="margin-top:14px"><strong>No additional retention period</strong> applies to your personal data beyond the 30-day processing window, other than the limited legal/tax records noted above.</p>
+
+    <h2>Data stored only on your device</h2>
+    <p>If you never signed in, your workout data lives <strong>only on your device</strong>. To remove it, simply
+    <strong>uninstall the app</strong> or clear its data from your phone settings — nothing needs to be requested.</p>
+
+    <h2>Delete some data without deleting your account</h2>
+    <p>You may also email us at the address above to request deletion of <strong>specific data</strong> (for example, your
+    leaderboard entry) while keeping your account.</p>
+
+    <h2>Contact</h2>
+    <div class="card"><p style="margin:0">Freedom Devs — PushUp Monkey<br>
+      Email: <a href="mailto:chatgptllbu@gmail.com">chatgptllbu@gmail.com</a></p></div>
+    <p style="margin-top:16px"><a href="../">← Privacy Policy</a></p>
+  </section>
+
+  <!-- ============ ESPAÑOL ============ -->
+  <section data-lang="es">
+    <p>Esta página explica cómo solicitar la eliminación de tu cuenta de <strong>PushUp Monkey</strong>
+    (desarrollada por <strong>Freedom Devs</strong>) y de los datos asociados a ella.</p>
+
+    <h2>Cómo solicitar la eliminación de tu cuenta y datos</h2>
+    <div class="card">
+      <ol>
+        <li>Envía un correo a <a class="mail" href="mailto:chatgptllbu@gmail.com?subject=Eliminar%20mi%20cuenta%20de%20PushUp%20Monkey">chatgptllbu@gmail.com</a>.</li>
+        <li>Usa el asunto <strong>«Eliminar mi cuenta de PushUp Monkey»</strong>.</li>
+        <li>Envíalo <strong>desde el correo con el que iniciaste sesión</strong> (o indícanos ese correo) para poder verificar la cuenta.</li>
+      </ol>
+      <p style="margin:0">Eliminaremos tu cuenta y los datos en la nube en un plazo de <strong>30 días</strong> y te confirmaremos por correo.</p>
+    </div>
+
+    <h2>Qué se elimina y qué se conserva</h2>
+    <table>
+      <tr><th>Dato</th><th>Acción</th></tr>
+      <tr><td>Datos de la cuenta (correo, nombre)</td><td>Se eliminan de forma permanente</td></tr>
+      <tr><td>Historial de entrenamientos, rachas y metas en la nube</td><td>Se eliminan de forma permanente</td></tr>
+      <tr><td>Entradas de ranking / clasificación</td><td>Se eliminan de forma permanente</td></tr>
+      <tr><td>Registros de suscripción</td><td>Se eliminan, salvo los registros mínimos de transacción que debemos conservar por motivos legales/fiscales y de prevención de fraude</td></tr>
+    </table>
+    <p style="margin-top:14px">No aplica ningún <strong>periodo de retención adicional</strong> a tus datos personales más allá de los 30 días de procesamiento, salvo los registros legales/fiscales limitados indicados arriba.</p>
+
+    <h2>Datos guardados solo en tu dispositivo</h2>
+    <p>Si nunca iniciaste sesión, tus datos de entrenamiento están <strong>solo en tu dispositivo</strong>. Para
+    borrarlos, simplemente <strong>desinstala la app</strong> o borra sus datos desde los ajustes del teléfono — no
+    hace falta solicitar nada.</p>
+
+    <h2>Eliminar algunos datos sin borrar tu cuenta</h2>
+    <p>También puedes escribirnos al correo de arriba para pedir la eliminación de <strong>datos concretos</strong>
+    (por ejemplo, tu entrada del ranking) conservando tu cuenta.</p>
+
+    <h2>Contacto</h2>
+    <div class="card"><p style="margin:0">Freedom Devs — PushUp Monkey<br>
+      Correo: <a href="mailto:chatgptllbu@gmail.com">chatgptllbu@gmail.com</a></p></div>
+    <p style="margin-top:16px"><a href="../">← Política de Privacidad</a></p>
+  </section>
+
+  <footer>© 2026 Freedom Devs · PushUp Monkey</footer>
+</div>
+
+<script>
+  function setLang(l){
+    document.querySelectorAll('section[data-lang]').forEach(s => s.style.display = s.dataset.lang===l ? 'block':'none');
+    document.getElementById('btn-en').classList.toggle('active', l==='en');
+    document.getElementById('btn-es').classList.toggle('active', l==='es');
+    document.documentElement.lang = l;
+  }
+  if ((navigator.language||'').toLowerCase().startsWith('es')) setLang('es');
+</script>
+</body>
+</html>
